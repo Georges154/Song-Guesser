@@ -203,41 +203,6 @@ const DB_URL="https://songguesser-17839-default-rtdb.europe-west1.firebasedataba
    dz: c'est le numéro du morceau sur Deezer (pour l'extrait audio).
    Si tu ne le connais pas, ne mets rien : le jeu cherche l'extrait tout seul. */
 const SONGS=[
-  {clue:"🧟🕺🌕",hint:"Les morts se mettent à danser",title:"Thriller",artist:"Michael Jackson"},
-  {clue:"🏃💨🧤",hint:"Fous le camp !",title:"Beat It",artist:"Michael Jackson"},
-  {clue:"🕴️🩸🚪",hint:"Annie, are you OK ?",title:"Smooth Criminal",artist:"Michael Jackson"},
-  {clue:"🧼🏫🎸",hint:"Le grunge des années 90",title:"Smells Like Teen Spirit",artist:"Nirvana"},
-  {clue:"👶🍬🎸",hint:"Un enfant tout doux, riff mythique",title:"Sweet Child O' Mine",artist:"Guns N' Roses"},
-  {clue:"🏨🌴🚫",hint:"Tu peux t'y installer, mais jamais partir",title:"Hotel California",artist:"Eagles"},
-  {clue:"🌍☮️🎹",hint:"Imagine un monde sans frontières",title:"Imagine",artist:"John Lennon"},
-  {clue:"🧑🎶😢",hint:"Prends une chanson triste et rends-la meilleure",title:"Hey Jude",artist:"The Beatles"},
-  {clue:"🧱🤔🎸",hint:"Un mur merveilleux",title:"Wonderwall",artist:"Oasis"},
-  {clue:"🙏🎸🏠",hint:"On y est à mi-chemin",title:"Livin' on a Prayer",artist:"Bon Jovi"},
-  {clue:"👑💃🎶",hint:"La reine de la piste a 17 ans",title:"Dancing Queen",artist:"ABBA"},
-  {clue:"👁️👮🫁",hint:"Je te surveillerai",title:"Every Breath You Take",artist:"The Police"},
-  {clue:"🎸💥⬇️",hint:"Un de plus qui mord la poussière",title:"Another One Bites the Dust",artist:"Queen"},
-  {clue:"🦶🦶👏",hint:"Deux coups de pied, un coup de main",title:"We Will Rock You",artist:"Queen"},
-  {clue:"🕺🪩🧬",hint:"Rester en vie sur la piste disco",title:"Stayin' Alive",artist:"Bee Gees"},
-  {clue:"📞👋🖤",hint:"Allô, c'est moi",title:"Hello",artist:"Adele"},
-  {clue:"☔🌧️💃",hint:"Sous la pluie, ella ella",title:"Umbrella",artist:"Rihanna"},
-  {clue:"💍👯‍♀️🖐️",hint:"Il fallait mettre une bague",title:"Single Ladies (Put a Ring on It)",artist:"Beyoncé"},
-  {clue:"☠️🧪💋",hint:"Un poison qui rend accro",title:"Toxic",artist:"Britney Spears"},
-  {clue:"🃏😐🎰",hint:"Le visage qui ne trahit rien au poker",title:"Poker Face",artist:"Lady Gaga"},
-  {clue:"🎤🍝😰",hint:"Une seule chance, ne la rate pas",title:"Lose Yourself",artist:"Eminem"},
-  {clue:"🎂🍾🕺",hint:"C'est ton anniversaire au club",title:"In da Club",artist:"50 Cent"},
-  {clue:"💃🤥🇨🇴",hint:"Les hanches ne mentent jamais",title:"Hips Don't Lie",artist:"Shakira & Wyclef Jean"},
-  {clue:"🛡️💪🔨",hint:"Rien ne peut te briser, tu es en métal",title:"Titanium",artist:"David Guetta & Sia"},
-  {clue:"😴⏰🪕",hint:"Réveille-moi quand ce sera fini",title:"Wake Me Up",artist:"Avicii"},
-  {clue:"🚢🧊❤️",hint:"Le thème d'un naufrage célèbre",title:"My Heart Will Go On",artist:"Céline Dion"},
-  {clue:"🌳🇫🇷🚶",hint:"La plus belle avenue du monde",title:"Les Champs-Élysées",artist:"Joe Dassin"},
-  {clue:"🚫😌🌹",hint:"Elle ne regrette rien du tout",title:"Non, je ne regrette rien",artist:"Édith Piaf"},
-  {clue:"⛰️💧🇮🇪",hint:"Des lacs irlandais, version française",title:"Les Lacs du Connemara",artist:"Michel Sardou"},
-  {clue:"🔥🎸🇫🇷",hint:"Allume ce qui brûle en toi",title:"Allumer le feu",artist:"Johnny Hallyday"},
-  {clue:"🥀😞🇫🇷",hint:"Plus rien ne la console",title:"Désenchantée",artist:"Mylène Farmer"},
-  {clue:"🚁🌍✈️",hint:"Partir sans bouger, de nuit comme de jour",title:"Voyage voyage",artist:"Desireless"},
-  {clue:"🙅‍♀️🔥🇫🇷",hint:"Un prénom qui a fait danser tout le monde",title:"Djadja",artist:"Aya Nakamura",theme:"rap"},
-  {clue:"💎👩🇨🇩",hint:"Belle, en italien",title:"Bella",artist:"Maître Gims",theme:"rap"},
-  {clue:"⚡🌍🥇",hint:"Le monde ou rien, mais pas les deux",title:"Le monde ou rien",artist:"PNL",theme:"rap"}
   {clue:"🕺🏙️🎺",hint:"Funky en ville",title:"Uptown Funk",artist:"Mark Ronson & Bruno Mars",dz:92734438},
   {clue:"🤸💃🚫",hint:"Secoue-toi et oublie",title:"Shake It Off",artist:"Taylor Swift",dz:89077555},
   {clue:"🦁📢🐯",hint:"Le cri du lion",title:"Roar",artist:"Katy Perry",dz:71645431},
@@ -557,4 +522,3 @@ if(dbOn()){$("board-btn").hidden=false;if(!pseudo)askName()}
 </script>
 </body>
 </html>
-
